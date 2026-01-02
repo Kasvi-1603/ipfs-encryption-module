@@ -1,0 +1,24 @@
+# Backend Dependencies for Biometric Identity System
+
+# Encryption
+pycryptodome==3.19.0
+
+# IPFS
+requests==2.31.0
+
+# File Locking
+filelock==3.13.1
+
+# Numerical operations
+numpy==1.26.3
+
+# Environment variables
+python-dotenv==1.0.0
+
+# Web3 (for blockchain interaction)
+web3==6.13.0
+
+# Flask (if using Flask app)
+flask==3.0.0
+flask-cors==4.0.0
+

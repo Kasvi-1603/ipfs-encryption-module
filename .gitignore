@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node (if any)
+node_modules/
+
+# ==============================================================================
+# SENSITIVE DATA - NEVER COMMIT!
+# ==============================================================================
+# Environment variables (contains secrets)
+.env
+
+# User data storage (contains CID mappings)
+user_mappings.json
+user_mappings.json.lock
+user_mappings.json.backup_*
+
+# Test data
+test_*.json
